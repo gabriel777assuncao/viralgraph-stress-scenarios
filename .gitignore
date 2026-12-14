@@ -1,0 +1,20 @@
+# Dependências e artefatos gerados
+**/vendor/
+**/node_modules/
+**/runtime/
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.*
+**/*.log
+
+# Dataset, snapshots e resultados de execução
+code/dataset/out/
+code/k6/results/
+code/k6/results-azure/
+code/k6/azure-smoke30/
+
+# IDE e sistema operacional
+.idea/
+.vscode/
+.DS_Store
